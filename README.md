@@ -22,6 +22,7 @@
 - [التثبيت](#التثبيت)
 - [إذا لم تعمل اللعبة بعد التثبيت](#إذا-لم-تعمل-اللعبة-بعد-التثبيت)
 - [التحقق من الحزمة](#التحقق-من-الحزمة)
+- [لقطات من اللعبة](#لقطات-من-اللعبة)
 - [الإزالة والاستعادة](#الإزالة-والاستعادة)
 - [أسئلة شائعة](#أسئلة-شائعة)
 - [حدود التعريب](#حدود-التعريب)
@@ -119,6 +120,29 @@ certutil -hashfile STARCULT_Arabic_v1.0.zip SHA256
 ```bat
 python tools\verify_sha256.py "المسار\إلى\مجلد\الحزمة" --zip STARCULT_Arabic_v1.0.zip
 ```
+
+## لقطات من اللعبة
+
+الصور من داخل اللعبة بعد التعريب. اضغط على أي صورة لعرضها بالحجم الكامل.
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/01-main-menu.webp"><img src="docs/screenshots/01-main-menu.webp" width="420"></a><br><sub>القائمة الرئيسية</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/02-story-scene.webp"><img src="docs/screenshots/02-story-scene.webp" width="420"></a><br><sub>مشهد من القصة داخل إطار لوحة</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/03-dialogue.webp"><img src="docs/screenshots/03-dialogue.webp" width="420"></a><br><sub>الحوارات وأسماء الشخصيات</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/04-nightmare.webp"><img src="docs/screenshots/04-nightmare.webp" width="420"></a><br><sub>مشاهد الحلم والكوابيس</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/05-creature.webp"><img src="docs/screenshots/05-creature.webp" width="420"></a><br><sub>المخلوقات في مشاهد القصة</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/06-night-lake.webp"><img src="docs/screenshots/06-night-lake.webp" width="420"></a><br><sub>حوارات الليل في المشاهد الخارجية</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/07-codex.webp"><img src="docs/screenshots/07-codex.webp" width="420"></a><br><sub>فهرس المعرفة: الطقوس والعوالم والشخصيات</sub></td>
+<td align="center" width="50%"></td>
+</tr>
+</table>
 
 ## الإزالة والاستعادة
 
