@@ -1,0 +1,60 @@
+name: اللعبة لا تعمل بعد التعريب
+description: شاشة سوداء، إغلاق فوري، أو تعليق بعد تثبيت التعريب.
+title: "[عطل] "
+labels: ["game-broken"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        قبل الإرسال: شغّل `STARCULTArabicPatch.exe` واضغط **إزالة التعريب**، ثم جرّب اللعبة.
+        إن عملت بالإنجليزية فالمشكلة في التعريب ونستطيع إصلاحها؛ لا تحذف مجلد اللعبة.
+
+  - type: dropdown
+    id: symptom
+    attributes:
+      label: ماذا يحدث بالضبط؟
+      options:
+        - شاشة سوداء بعد شعار الاستوديو
+        - اللعبة تُغلق فورًا بلا رسالة
+        - تعلق في شاشة التحميل
+        - تعمل لكن النص يظهر مربعات أو بلا حروف عربية
+        - مشكلة أخرى
+    validations:
+      required: true
+
+  - type: input
+    id: buildid
+    attributes:
+      label: buildid من Steam
+      description: Steam ← خصائص اللعبة ← Updates ← رقم buildid
+      placeholder: "26975207"
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: نظام التشغيل
+      placeholder: "Windows 11 23H2"
+    validations:
+      required: true
+
+  - type: textarea
+    id: playerlog
+    attributes:
+      label: محتوى Player.log (آخر 40 سطرًا)
+      description: من `%USERPROFILE%\AppData\LocalLow\<الاستوديو>\<اللعبة>\Player.log`
+      render: text
+    validations:
+      required: false
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: خطوات التثبيت التي نفّذتها
+      placeholder: |
+        1. فككت ضغط الحزمة في ...
+        2. شغّلت المثبّت واخترت المسار ...
+        3. ظهرت الرسالة ...
+    validations:
+      required: true

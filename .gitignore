@@ -1,0 +1,17 @@
+# الحزم تُرفَع في Releases لا في المستودع
+*.zip
+*.7z
+*.rar
+*.pck
+*.pak
+*.exe
+*.dll
+*.so
+
+# مخرجات ونسخ احتياطية
+*.bak
+*.tmp
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db

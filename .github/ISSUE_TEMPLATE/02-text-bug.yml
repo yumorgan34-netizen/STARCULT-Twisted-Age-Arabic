@@ -1,0 +1,56 @@
+name: خطأ في نص أو ترجمة
+description: نص إنجليزي بقي كما هو، ترجمة غير دقيقة، نص مقطوع، أو حروف غير متصلة.
+title: "[نص] "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        صورة واحدة تساوي عشر رسائل: أرفق لقطة للشاشة إن أمكن (اسحبها إلى مربع الوصف).
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: أين ظهر النص؟
+      options:
+        - القوائم أو الإعدادات
+        - المتجر أو الترقيات
+        - دفتر المهام
+        - الحوارات والقصة
+        - أسماء العناصر وأوصافها
+        - الخريطة والمناطق
+        - مكان آخر
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: النص الظاهر حاليًا
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: النص المقترح
+      render: text
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: كيف أصل إلى هذه الشاشة؟
+      placeholder: "مثال: من المتجر ← تبويب الترقيات ← آخر عنصر."
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: إصدار التعريب
+      placeholder: "v1.0"
+    validations:
+      required: true
