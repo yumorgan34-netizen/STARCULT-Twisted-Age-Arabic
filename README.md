@@ -8,7 +8,7 @@
 ![المنصة](https://img.shields.io/badge/platform-Windows-0b6fc2?style=flat-square)
 ![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
 
-[**⬇️ تحميل التعريب v1.0**](https://github.com/yumorgan34-netizen/STARCULT-Twisted-Age-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/STARCULT-Twisted-Age-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/STARCULT-Twisted-Age-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+[**⬇️ تحميل التعريب v1.1**](https://github.com/yumorgan34-netizen/STARCULT-Twisted-Age-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/STARCULT-Twisted-Age-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/STARCULT-Twisted-Age-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
 
 </div>
 
@@ -38,8 +38,8 @@
 | **اللعبة** | STARCULT Twisted Age — ستاركولت |
 | **المعرّف على Steam** | [4517570](https://store.steampowered.com/app/4517570) |
 | **المنصة** | Steam · Windows |
-| **الإصدار** | v1.0 — 2026-12-03 |
-| **حجم التعريب** | 33 م.ب |
+| **الإصدار** | v1.1 — 2026-12-13 |
+| **حجم التعريب** | 39.5 م.ب |
 | **صيغة التوزيع** | حزمة ZIP — ملفات ترجمة فقط |
 
 ## ما الذي يشمله
@@ -106,19 +106,19 @@
 قد يصل التحميل ناقصًا إذا انقطع الاتصال، والحزمة كبيرة. قارن البصمة قبل التشغيل:
 
 ```bat
-certutil -hashfile STARCULT_Arabic_v1.0.zip SHA256
+certutil -hashfile STARCULT_Arabic_v1.1.zip SHA256
 ```
 
 البصمة الصحيحة لهذا الإصدار:
 
 ```text
-411ddc8e60bf9bc8f4cf4111dd929e6a6d32f402b42a94891b4a7624b5c58bc4
+ff5910843e6cf97eed5e6344e57264ec4f1fe03b394712bd8be9f6cb3aab895c
 ```
 
 أو استخدم السكربت المرفق ليتحقق من كل ملف في `SHA256SUMS.txt`:
 
 ```bat
-python tools\verify_sha256.py "المسار\إلى\مجلد\الحزمة" --zip STARCULT_Arabic_v1.0.zip
+python tools\verify_sha256.py "المسار\إلى\مجلد\الحزمة" --zip STARCULT_Arabic_v1.1.zip
 ```
 
 ## لقطات من اللعبة
@@ -175,6 +175,10 @@ python tools\verify_sha256.py "المسار\إلى\مجلد\الحزمة" --zip 
 
 ## سجل التغييرات
 
+### v1.1 — 2026-12-13
+
+- بناء جديد للحزمة والمثبّت، وبصمات محدَّثة في `SHA256SUMS.txt`.
+
 ### v1.0 — 2026-12-03
 
 - الإصدار الأول: تعريب الواجهة والقوائم والإعدادات.
@@ -205,6 +209,6 @@ Install: close the game, run `STARCULTArabicPatch.exe`, let it find the Steam fo
 
 Download the latest pack from [Releases](https://github.com/yumorgan34-netizen/STARCULT-Twisted-Age-Arabic/releases). Remove the added files to uninstall.
 - **If the game stops working:** uninstall the patch first, then verify the game files in Steam. Do not delete the game folder.
-- **Integrity:** compare the archive with `SHA256SUMS.txt`, or run `python tools/verify_sha256.py <folder> --zip STARCULT_Arabic_v1.0.zip`.
+- **Integrity:** compare the archive with `SHA256SUMS.txt`, or run `python tools/verify_sha256.py <folder> --zip STARCULT_Arabic_v1.1.zip`.
 This pack contains translation files only — no game assets. The game and its assets belong to their owners.
 Broken text or a black screen? Open an [issue](https://github.com/yumorgan34-netizen/STARCULT-Twisted-Age-Arabic/issues/new/choose) and we will fix it.
